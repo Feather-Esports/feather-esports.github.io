@@ -98,7 +98,6 @@ export const teamRegions: TeamRegion[] = [
         players: [
           { username: "Divine", country: "us", role: "tank" },
           { username: "kay", country: "gb", role: "damage" },
-          { username: "JacKaL", country: "xx", role: "damage" },
           { username: "pawsome", country: "xx", role: "support" },
           { username: "Violet", country: "de", role: "support" },
         ],
@@ -108,16 +107,6 @@ export const teamRegions: TeamRegion[] = [
           { username: "Divine", country: "us", role: "captain" },
           { username: "Aristophanes", country: "xx", role: "coach" },
         ],
-      },
-      {
-        id: "gannet",
-        name: "Gannet",
-        region: "EMEA",
-        color: "#FFEE8C",
-        platform: "mixed",
-        skillTier: "Open",
-        players: [{ username: "Atlantic", country: "xx", role: "support" }],
-        staff: [],
       },
       {
         id: "nightwing",
@@ -159,6 +148,7 @@ export const teamRegions: TeamRegion[] = [
           { username: "Alchxmist", country: "xx", role: "support" },
           { username: "Ravnge", country: "gb", role: "flex" },
           { username: "Yuri", country: "nl", role: "flex" },
+          { username: "Genesis", country: "us", role: "flex" },
         ],
         staff: [
           { username: "Kepler", country: "dz", role: "manager" },
@@ -185,24 +175,6 @@ export const teamRegions: TeamRegion[] = [
         staff: [{ username: "Luna", country: "de", role: "manager" }],
       },
       {
-        id: "kite",
-        name: "Kite",
-        region: "EMEA",
-        color: "#BFD92A",
-        platform: "pc",
-        skillTier: "3.8K",
-        players: [
-          { username: "ninja", country: "dz", role: "damage" },
-          { username: "Traceless", country: "nl", role: "support" },
-        ],
-        staff: [
-          { username: "Luna", country: "de", role: "manager" },
-          { username: "Kepler", country: "dz", role: "manager" },
-          { username: "ninja", country: "dz", role: "manager" },
-          { username: "Luna", country: "de", role: "coach" },
-        ],
-      },
-      {
         id: "canary",
         name: "Canary",
         region: "EMEA",
@@ -221,25 +193,6 @@ export const teamRegions: TeamRegion[] = [
         ],
       },
       {
-        id: "cuckoo",
-        name: "Cuckoo",
-        region: "EMEA",
-        color: "#97BAD6",
-        platform: "mixed",
-        skillTier: "3.3K",
-        players: [
-          { username: "Tyraxxis", country: "gb", role: "tank" },
-          { username: "FR4M3D", country: "gb", role: "damage" },
-          { username: "LucaDiogo", country: "lu", role: "support" },
-          { username: "ama", country: "fr", role: "support" },
-          { username: "ItsToshi", country: "gb", role: "flex" },
-        ],
-        staff: [
-          { username: "LucaDiogo", country: "lu", role: "manager" },
-          { username: "Blaco", country: "dk", role: "coach" },
-        ],
-      },
-      {
         id: "pigeon",
         name: "Pigeon",
         region: "EMEA",
@@ -255,6 +208,7 @@ export const teamRegions: TeamRegion[] = [
         staff: [
           { username: "Aj", country: "sa", role: "manager" },
           { username: "CDN", country: "ro", role: "captain" },
+          { username: "Luna", country: "de", role: "coach" },
           { username: "hori", country: "gb", role: "coach" },
         ],
       },
@@ -266,27 +220,6 @@ export const teamRegions: TeamRegion[] = [
     icon: "pixel:globe-americas-solid",
     color: "#E75555",
     teams: [
-      {
-        id: "eagle",
-        name: "Eagle",
-        region: "NA",
-        color: "#A06B54",
-        platform: "pc",
-        skillTier: "Inter",
-        players: [
-          { username: "Throwfist", country: "us", role: "tank" },
-          { username: "Dark", country: "kw", role: "damage" },
-          { username: "Cowboybvop", country: "us", role: "damage", sub: true },
-          { username: "22imon", country: "do", role: "support" },
-          { username: "wuoko", country: "us", role: "support" },
-        ],
-        staff: [
-          { username: "Spinda", country: "us", role: "manager" },
-          { username: "Kepler", country: "dz", role: "manager" },
-          { username: "Dark", country: "kw", role: "captain" },
-          { username: "charlie", country: "gb", role: "coach" },
-        ],
-      },
       {
         id: "raven",
         name: "Raven",
@@ -301,7 +234,6 @@ export const teamRegions: TeamRegion[] = [
           { username: "Eli", country: "us", role: "damage", sub: true },
           { username: "Genesis", country: "us", role: "support" },
           { username: "Starkiller", country: "us", role: "support" },
-          { username: "worryn", country: "us", role: "flex" },
         ],
         staff: [
           { username: "Genesis", country: "us", role: "manager" },
@@ -326,29 +258,6 @@ export const teamRegions: TeamRegion[] = [
           { username: "Kepler", country: "dz", role: "manager" },
           { username: "Crow", country: "xx", role: "captain" },
           { username: "Aubstacle", country: "us", role: "coach" },
-        ],
-      },
-      {
-        id: "kagu",
-        name: "Kagu",
-        region: "NA",
-        color: "#6B9ED0",
-        platform: "pc",
-        skillTier: "3.8K",
-        players: [
-          { username: "Kepler", country: "dz", role: "tank" },
-          { username: "Foxie", country: "us", role: "damage" },
-          { username: "penny", country: "jp", role: "damage" },
-          { username: "SOK", country: "xx", role: "support" },
-          { username: "Sugar", country: "xx", role: "support" },
-          { username: "Sid", country: "gb", role: "support" },
-          { username: "yiruzu", country: "de", role: "flex", sub: true },
-        ],
-        staff: [
-          { username: "Sid", country: "gb", role: "manager" },
-          { username: "Kepler", country: "dz", role: "manager" },
-          { username: "Shadowy", country: "gb", role: "coach" },
-          { username: "veintidosimon", country: "do", role: "coach" },
         ],
       },
       {
