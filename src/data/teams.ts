@@ -201,7 +201,6 @@ export const teamRegions: TeamRegion[] = [
         skillTier: "3.3K",
         players: [
           { username: "CDN", country: "ro", role: "damage" },
-          { username: "Melancholia", country: "gb", role: "damage" },
           { username: "Ari", country: "xx", role: "damage" },
           { username: "Engelgirl", country: "de", role: "support" },
         ],
