@@ -206,7 +206,7 @@ export const teamRegions: TeamRegion[] = [
           { username: "Engelgirl", country: "de", role: "support" },
         ],
         staff: [
-          { username: "Aj", country: "sa", role: "manager" },
+          { username: "hori", country: "gb", role: "manager" },
           { username: "CDN", country: "ro", role: "captain" },
           { username: "Luna", country: "de", role: "coach" },
           { username: "hori", country: "gb", role: "coach" },
