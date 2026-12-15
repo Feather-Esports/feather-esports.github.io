@@ -98,7 +98,7 @@ export type StaffMember = {
 
 export const staff: StaffMember[] = [
   { id: "kepler", name: "Kepler", color: "#221d75", roles: ["founders"], subRoles: ["networking", "team"] },
-  { id: "yiruzu", name: "yiruzu", color: "#0288df", roles: ["founders"], subRoles: ["networking", "tech", "media"] },
+  { id: "yiruzu", name: "yiruzu", color: "#0288df", roles: ["founders"], subRoles: ["networking", "team", "tech", "media"] },
   { id: "yuri", name: "Yuri", color: "#7252b3", roles: ["founders"], subRoles: ["tech", "media"] },
   { id: "blaco", name: "Blaco", color: "#2ba90a", roles: ["founders"], subRoles: ["community"] },
   { id: "luna", name: "Luna", color: "#ff0100", roles: ["founders"], subRoles: ["hr"] },
@@ -108,4 +108,6 @@ export const staff: StaffMember[] = [
   { id: "sid", name: "Sid", color: "#ed7819", roles: ["staff"], subRoles: ["team"] },
   { id: "callson", name: "Callson", color: "#16171b", roles: ["media"], subRoles: ["media"] },
   { id: "rain", name: "Rain", color: "#94cdde", roles: ["media"], subRoles: ["media"] },
+  { id: "playback", name: "Playback", color: "#e0986c", roles: ["media"], subRoles: ["media"] },
+  { id: "bagel", name: "bagel", color: "#ede2cf", roles: ["media"], subRoles: ["media"] },
 ]
