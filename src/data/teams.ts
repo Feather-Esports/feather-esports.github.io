@@ -79,7 +79,7 @@ export const teamRegions: TeamRegion[] = [
           { username: "jop", country: "gb", role: "damage" },
           { username: "Snow", country: "es", role: "damage" },
           { username: "Luna", country: "de", role: "support" },
-          { username: "Blaco", country: "dk", role: "support", sub: true },
+          { username: "Sasha", country: "dk", role: "support", sub: true },
           { username: "Aj", country: "sa", role: "support" },
         ],
         staff: [
@@ -100,10 +100,10 @@ export const teamRegions: TeamRegion[] = [
           { username: "kay", country: "gb", role: "damage" },
           { username: "pawsome", country: "xx", role: "support" },
           { username: "Violet", country: "de", role: "support" },
+          { username: "fifi", country: "pl", role: "flex", sub: true },
         ],
         staff: [
           { username: "Aj", country: "sa", role: "manager" },
-          { username: "fifi", country: "pl", role: "manager" },
           { username: "Divine", country: "us", role: "captain" },
           { username: "Aristophanes", country: "xx", role: "coach" },
         ],
@@ -120,13 +120,13 @@ export const teamRegions: TeamRegion[] = [
           { username: "Kepler", country: "dz", role: "tank" },
           { username: "yiruzu", country: "de", role: "damage" },
           { username: "Swifty", country: "gb", role: "damage" },
-          { username: "Blaco", country: "dk", role: "support" },
+          { username: "Sasha", country: "dk", role: "support" },
           { username: "Sid", country: "gb", role: "support" },
         ],
         staff: [
           { username: "Kepler", country: "dz", role: "manager" },
           { username: "yiruzu", country: "de", role: "manager" },
-          { username: "Blaco", country: "dk", role: "captain" },
+          { username: "Sasha", country: "dk", role: "captain" },
           { username: "Yuri", country: "nl", role: "captain" },
           { username: "Aubstacle", country: "us", role: "coach" },
         ],
@@ -143,7 +143,7 @@ export const teamRegions: TeamRegion[] = [
           { username: "yiruzu", country: "de", role: "damage" },
           { username: "Note", country: "xx", role: "damage" },
           { username: "Aksar", country: "xx", role: "damage" },
-          { username: "Blaco", country: "dk", role: "support" },
+          { username: "Sasha", country: "dk", role: "support" },
           { username: "Invicta", country: "xx", role: "support" },
           { username: "Alchxmist", country: "xx", role: "support" },
           { username: "Ravnge", country: "gb", role: "flex" },
@@ -168,7 +168,7 @@ export const teamRegions: TeamRegion[] = [
           { username: "Kepler", country: "dz", role: "damage" },
           { username: "hori", country: "gb", role: "flex" },
           { username: "Genesis", country: "us", role: "flex" },
-          { username: "Blaco", country: "dk", role: "flex" },
+          { username: "Sasha", country: "dk", role: "flex" },
           { username: "yiruzu", country: "de", role: "flex" },
           { username: "Aj", country: "sa", role: "flex" },
         ],
@@ -184,10 +184,13 @@ export const teamRegions: TeamRegion[] = [
         players: [
           { username: "Callson", country: "xx", role: "damage" },
           { username: "Playback", country: "xx", role: "damage" },
+          { username: "ZOOOM", country: "xx", role: "support" },
+          { username: "ornatecircle", country: "xx", role: "support" },
         ],
         staff: [
           { username: "Callson", country: "xx", role: "manager" },
-          { username: "Blaco", country: "dk", role: "coach" },
+          { username: "F9f9", country: "xx", role: "coach" },
+          { username: "Sasha", country: "dk", role: "coach" },
         ],
       },
       {
@@ -218,7 +221,7 @@ export const teamRegions: TeamRegion[] = [
         players: [
           { username: "CDN", country: "ro", role: "damage" },
           { username: "Ari", country: "xx", role: "damage" },
-          { username: "Engelgirl", country: "de", role: "support" },
+          { username: "Engel", country: "de", role: "support" },
         ],
         staff: [
           { username: "hori", country: "gb", role: "manager" },
